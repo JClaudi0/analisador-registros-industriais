@@ -1,4 +1,4 @@
-# Lista 4 — Analisador de Registros de Máquina Industrial
+# Lista 4 - Analisador de Registros de Máquina Industrial
 
 Projeto escrito em **linguagem C**.
 
